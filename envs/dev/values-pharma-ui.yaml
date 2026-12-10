@@ -2,7 +2,7 @@ replicaCount: 1
 fullnameOverride: pharma-ui
 image:
   repository: 640584914236.dkr.ecr.us-east-1.amazonaws.com/pharma-ui
-  tag: sha-b8aa312
+  tag: sha-d64f07d
   pullPolicy: Always
 service:
   type: ClusterIP
