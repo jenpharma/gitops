@@ -2,7 +2,7 @@ replicaCount: 1
 fullnameOverride: notification-service
 image:
   repository: 640584914236.dkr.ecr.us-east-1.amazonaws.com/notification-service
-  tag: sha-c39ad23
+  tag: sha-207ed1b
   pullPolicy: Always
 service:
   type: ClusterIP
